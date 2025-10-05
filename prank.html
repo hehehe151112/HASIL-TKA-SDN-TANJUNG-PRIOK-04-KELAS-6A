@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pesan Khusus Untukmu</title>
+    <style>
+        /* CSS akan dimasukkan di sini */
+        body {
+            background-color: #333; /* Warna dasar gelap */
+            overflow: hidden;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .card {
+            background-color: white;
+            color: black;
+            padding: 15px 30px;
+            border: 2px solid black;
+            border-radius: 5px;
+            font-family: Arial, sans-serif;
+            font-size: 1.5em;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            transform: rotate(0deg);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+            transition: transform 0.1s ease-out; /* Untuk sedikit animasi */
+        }
+
+        .smiley {
+            margin-left: 15px;
+            font-size: 1.8em;
+        }
+
+        /* Mengatur posisi dan rotasi kartu-kartu yang berbeda */
+        .card:nth-child(1) { top: 10%; left: 15%; transform: rotate(-5deg); }
+        .card:nth-child(2) { top: 30%; left: 55%; transform: rotate(10deg); background-color: black; color: white; }
+        .card:nth-child(3) { bottom: 20%; left: 25%; transform: rotate(3deg); }
+        .card:nth-child(4) { bottom: 5%; right: 10%; transform: rotate(-15deg); }
+        .card:nth-child(5) { top: 50%; left: 5%; transform: rotate(20deg); background-color: black; color: white; }
+        .card:nth-child(6) { top: 5%; right: 40%; transform: rotate(-8deg); }
+        .card:nth-child(7) { bottom: 50%; right: 5%; transform: rotate(12deg); }
+
+        /* Efek latar belakang glitch/merah yang terinspirasi video */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                45deg,
+                #f00,
+                #f00 5px,
+                #333 5px,
+                #333 10px
+            );
+            opacity: 0.1;
+            z-index: -1;
+            animation: glitch-bg 5s infinite alternate;
+        }
+
+        @keyframes glitch-bg {
+            0% { transform: translate(1px, 1px); }
+            50% { transform: translate(-1px, -1px); }
+            100% { transform: translate(1px, -1px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">you are an idiot <span class="smiley">😀😀😀</span></div>
+    <div class="card">you are an idiot <span class="smiley">😀😀😀</span></div>
+    <div class="card">you are an idiot <span class="smiley">😀😀😀</span></div>
+    <div class="card">you are an idiot <span class="smiley">😀😀😀</span></div>
+    <div class="card">you are an idiot <span class="smiley">😀😀😀</span></div>
+    <div class="card">you are an idiot <span class="smiley">😀😀😀</span></div>
+    <div class="card">you are an idiot <span class="smiley">😀😀😀</span></div>
+    
+</body>
+</html>
